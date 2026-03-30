@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Sistema de Gestão de Futebol Amador",
+  "description": "Gerenciador de peladas com cadastro de jogadores, níveis de estrelas e sorteio de times.",
+  "requestFramePermissions": []
+}
